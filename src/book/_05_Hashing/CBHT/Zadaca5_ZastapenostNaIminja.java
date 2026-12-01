@@ -171,8 +171,8 @@ public class Zadaca5_ZastapenostNaIminja {
                     names = (br.readLine()).toUpperCase();
 
                 } else {
-                    System.out.println(sex + " " + resF1.getElement().getKey().toString()
-                            + " " + resF1.getElement().getValue().toString());
+                    System.out.println(sex + " " + resF2.getElement().getKey().toString()
+                            + " " + resF2.getElement().getValue().toString());
                     names = (br.readLine()).toUpperCase();
 
                 }
