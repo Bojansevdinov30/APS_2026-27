@@ -26,7 +26,7 @@ Elena: 1
 Filip: 5
 Marko: 2
 */
-public class Zadaca11_Kompanija {
+public class Zadaca11_Kompanija_Teska {
     static Map<String, List<String>> bosses = new HashMap<>(); // од менаџери во листа од вработени
     static Map<String, Integer> employeeCount = new HashMap<>(); // cache
 
