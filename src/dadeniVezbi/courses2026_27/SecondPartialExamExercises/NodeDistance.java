@@ -74,7 +74,7 @@ class BTree<E> {
     }
 
     public void makeRoot(E elem) {
-        root = new BNode(elem);
+        root = new BNode<>(elem);
     }
 
     public void makeRootNode(BNode<E> node) {
