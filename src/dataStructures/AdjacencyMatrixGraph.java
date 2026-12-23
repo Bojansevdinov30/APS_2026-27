@@ -29,8 +29,8 @@ public class AdjacencyMatrixGraph<T> {
     }
 
     public void addEdge(int source, int destination) {
-        matrix[source][destination] = 0;
-        matrix[destination][source] = 0; // For undirected graph
+        matrix[source][destination] = 1;
+        matrix[destination][source] = 1; // For undirected graph
     }
 
     public boolean isEdge(int source, int destination) {
